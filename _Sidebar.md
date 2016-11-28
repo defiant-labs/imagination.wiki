@@ -1,5 +1,4 @@
 # Formats
-
-[MDF](ISO)
-[MDF](CDI)
-[MDF](MDF)
+ - [ISO](ISO)
+ - [CDI](CDI)
+ - [MDF](MDF)
