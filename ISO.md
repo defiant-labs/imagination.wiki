@@ -10,3 +10,4 @@ Each sector is 2048 bytes.
 
 ### References
  - http://www.angelfire.com/pa2/mpx/iso9660.html
+ - http://students.mimuw.edu.pl/SO/Projekt02-03/temat2-g5/Michal_Malinowski/iso9660.html
