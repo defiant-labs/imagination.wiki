@@ -7,3 +7,6 @@ An ISO image is an archive file of an optical disc, a type of disk image compose
 Each sector is 2048 bytes.
 
 ![ISO 9660 File System](http://2.bp.blogspot.com/-O2eAw68J_98/UbrcQrw6jiI/AAAAAAAAAK4/ner4AHDkWUM/s640/Screenshot+from+2013-06-14+17:02:32.png)
+
+### References
+ - http://www.angelfire.com/pa2/mpx/iso9660.html
