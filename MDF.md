@@ -1,6 +1,6 @@
 ### Media Descriptor File
 
-Media Descriptor File (MDF) is a proprietary disc image file format developed for Alcohol 120%, an optical disc authoring program. Daemon Tools, MagicISO, and PowerDVD can also read the MDF format.[1] A disc image is a computer file replica of the computer files and file system of an optical disc.
+Media Descriptor File (MDF) is a proprietary disc image file format developed for Alcohol 120%, an optical disc authoring program. Daemon Tools, MagicISO, and PowerDVD can also read the MDF format.
 
 Unlike an ISO image, a Media Descriptor File can contain multiple layers (as used in dual-layer recording) and multiple optical disc tracks. Like the IMG file format, a Media Descriptor File is a "raw" image of an optical disc. The word raw implies that the copy is precise, bit-for-bit, including (where appropriate) file-system metadata.
 
